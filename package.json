@@ -34,7 +34,8 @@
   "license": "MIT",
   "dependencies": {
     "feedsmith": "3.0.0-rc.1",
-    "hexo-util": "4.0.0"
+    "hexo-util": "4.0.0",
+    "html-to-text": "^10.0.1"
   },
   "devDependencies": {
     "camaro": "6.5.0",
